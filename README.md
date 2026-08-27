@@ -1,6 +1,6 @@
 # Muhammad Bilal | Evolutionary Genomics
 
-Personal research portfolio for Muhammad Bilal, a doctoral researcher at Oakland University working across microbial pangenomics, phylogenomics, molecular clocks, astrobiology, and reproducible bioinformatics.
+Personal research portfolio for Muhammad Bilal, a doctoral researcher at Oakland University working across microbial pangenomics, phylogenomics, molecular clocks, astrobiology, and reproducible bioinformatics.\n\nLive website: https://mbilal-ou.github.io/portfolio/
 
 ## Portfolio highlights
 
